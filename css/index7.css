@@ -1,0 +1,210 @@
+* {
+    margin: 0 auto;
+    padding: 0;
+}
+
+#layer-wrap {
+    width: 100%;
+    height: 100%;
+    z-index: 3;
+    position: absolute;
+    display: none;
+}
+
+#layer-wrap.active {
+    display: block;
+}
+
+#layer-popup {
+    width: 500px;
+    height: 400px;
+    background-color: white;
+    border: solid 5px black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-weight: bold;
+}
+
+.close {
+    bottom: 20px;
+    position: absolute;
+}
+
+header {
+    width: 1200px;
+    height: 100px;
+    position: relative;
+    z-index: 1;
+}
+
+section {
+    width: 1200px;
+    height: 500px;
+    position: relative;
+}
+
+footer {
+    width: 1200px;
+    height: 100px;
+    position: relative;
+}
+
+.logo {
+    width: 200px;
+    height: 40px;
+    position: absolute;
+    top: 50%;
+    transform: translate(0, -50%);
+}
+
+ul>li {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.main {
+    width: 800px;
+    height: 40px;
+    position: absolute;
+    right: 20px;
+    top: 30px;
+}
+
+.main>li {
+    background-color: honeydew;
+    width: 200px;
+    float: left;
+}
+
+.main>li>a {
+    color: black;
+    width: 200px;
+    height: 50px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sub>li {
+    width: 200px;
+    background-color: honeydew;
+}
+
+.sub>li>a {
+    color: black;
+    width: 200px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main>li:hover>a {
+    color: white;
+    background-color: rgb(37, 32, 68);
+}
+
+.sub>li:hover>a {
+    color: white;
+    background-color: rgb(37, 32, 68);
+}
+
+.sub {
+    display: none;
+}
+
+.imgs {
+    width: 1200px;
+    height: 300px;
+    position: relative;
+}
+
+.imgs>img {
+    width: 100%;
+    position: absolute;
+    left: 0;
+}
+
+.contents {
+    width: 400px;
+    height: 200px;
+    float: left;
+    position: relative;
+}
+
+.tab>li {
+    width: 100px;
+    float: left;
+}
+
+.tab>li>a {
+    width: 100%;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}   
+
+.on-click {
+    background-color: #333;
+    color: #fff;
+}
+
+#notice {
+    clear: both;
+}
+
+#notice>ol {
+    padding-left: 30px;
+    padding-top: 10px;
+}
+
+.contents>div {
+    clear: both;
+    position: absolute;
+    width: 100%;
+    height: 150px;
+    top: 50px;
+}
+
+#gallery {
+    display: none;
+    background-color: salmon;
+}
+
+.copy {
+    width: 800px;
+    height: 100px;
+    text-align: center;
+    position: absolute;
+    left: 200px;
+}
+
+.copy>p {
+    font-size: 10pt;
+    padding-top: 20px;
+}
+
+.sns {
+    width: 200px;
+    height: 100px;
+    position: absolute;
+    right: 0;
+}
+
+.sns>img {
+    width: 15%;
+    padding: 3px;
+    padding-top: 50%;
+    transform: translate(0, -50%);
+}
